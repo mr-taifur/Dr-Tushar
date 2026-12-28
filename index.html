@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dr. Minhazur Rahman Tushar | Neonatal & Child Medicine Specialist, Dhaka</title>
+  <meta name="description" content="Dr. Minhazur Rahman Tushar, Assistant Professor and pediatrician with 14+ years of experience in neonatal and child medicine in Uttara, Dhaka, Bangladesh." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind via CDN (no build step) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      fontFamily: { heading: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'], body: ['Inter', 'system-ui', 'sans-serif'] },
+      colors: { brand: { DEFAULT: '#0d9488', dark: '#0f766e', deep: '#115e59', soft: '#ccfbf1', mist: '#ecfaf8' }, ink: '#0b2b3b' }
+    } } };
+  </script>
+
+  <style>
+    body { font-family: Inter, system-ui, sans-serif; color: #475569; background: #f8fbfb; }
+    h1, h2, h3, .font-heading { font-family: "Plus Jakarta Sans", system-ui, sans-serif; color: #0b2b3b; letter-spacing: -0.02em; }
+    section[id] { scroll-margin-top: 4.5rem; }
+    .ic { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+
+    /* Navigation */
+    .glass-nav { background: rgba(231,247,251,.8); -webkit-backdrop-filter: blur(14px) saturate(160%); backdrop-filter: blur(14px) saturate(160%); border-bottom: 1px solid rgba(13,148,136,.12); }
+    .nav-link { position: relative; padding: .5rem 0; font-weight: 500; transition: color .2s; }
+    .nav-link::after { content: ""; position: absolute; left: 0; bottom: 0; height: 2px; width: 0; background: #0d9488; transition: width .25s; }
+    .nav-link:hover, .nav-link.active { color: #0d9488; }
+    .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+
+    /* Backgrounds */
+    .hero-bg { background: radial-gradient(48rem 28rem at 85% 20%, rgba(94,234,212,.38), transparent 65%), radial-gradient(30rem 20rem at 0% 90%, rgba(253,230,138,.35), transparent 70%), linear-gradient(120deg, #e3f6f4, #f4fbfa 60%, #eaf8f6); }
+    .dots { background-image: radial-gradient(rgba(13,148,136,.16) 1.4px, transparent 1.4px); background-size: 22px 22px; }
+
+    /* Headings */
+    .h-rule::after { content: ""; display: block; width: 3.5rem; height: 4px; border-radius: 4px; margin-top: .7rem; background: linear-gradient(90deg, #0d9488, #fbbf24); }
+    .h-rule.center::after { margin-inline: auto; }
+
+    /* Cards, chips, buttons */
+    .card { background: #fff; border: 1px solid #e2eceb; border-radius: 1.25rem; }
+    .lift { transition: transform .25s, box-shadow .25s, border-color .25s; }
+    .lift:hover { transform: translateY(-4px); border-color: #5eead4; box-shadow: 0 18px 36px -20px rgba(13,148,136,.45); }
+    .chip { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 1rem; flex-shrink: 0; }
+    .c-teal { background: #ccfbf1; color: #0f766e; } .c-sky { background: #e0f2fe; color: #0369a1; }
+    .c-sun { background: #fef3c7; color: #b45309; }  .c-rose { background: #ffe4e6; color: #be123c; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; border-radius: 999px; font-weight: 600; padding: .85rem 1.5rem; transition: background .2s, color .2s, transform .15s; }
+    .btn:active { transform: scale(.98); }
+    .btn-solid { background: #0d9488; color: #fff; box-shadow: 0 10px 22px -12px rgba(13,148,136,.8); }
+    .btn-solid:hover { background: #0f766e; }
+    .btn-line { border: 1.5px solid #0d9488; color: #0f766e; background: rgba(255,255,255,.7); }
+    .btn-line:hover { background: #0d9488; color: #fff; }
+    .btn-white { background: #fff; color: #115e59; }
+    .btn-white:hover { background: #ccfbf1; }
+
+    /* Gentle floating motion for decorative bits */
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    .float { animation: float 6s ease-in-out infinite; } .float-2 { animation: float 7.5s ease-in-out -2s infinite; }
+
+    :focus-visible { outline: 3px solid #5eead4; outline-offset: 3px; border-radius: .4rem; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto !important; } * { transition: none !important; animation: none !important; } }
+  </style>
+</head>
+
+<body class="antialiased">
+
+  <!-- Icon sprite: <svg class="ic"><use href="#i-name"/></svg> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M8 14h.01M12 14h.01M16 14h.01"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M12 20s-8-4.6-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.4 12 20 12 20z"/><path d="M6 12h3l1.5-3 2 5 1.5-2H18"/></symbol>
+    <symbol id="i-baby" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 10h.01M15 10h.01M9 15c1 1.2 2 1.6 3 1.6s2-.4 3-1.6M12 3c1.5 0 2.5 1 2.5 2"/></symbol>
+    <symbol id="i-steth" viewBox="0 0 24 24"><path d="M6 3v6a4 4 0 0 0 8 0V3M10 13v2a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="11" r="2"/></symbol>
+    <symbol id="i-hospital" viewBox="0 0 24 24"><path d="M4 21V7l8-4 8 4v14M2 21h20M12 9v5M9.5 11.5h5M10 21v-3h4v3"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-syringe" viewBox="0 0 24 24"><path d="M18 2l4 4M15 5l4 4M3 21l4-1 11-11-3-3L4 17zM8 12l2 2M5 15l2 2"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 21h18M6 17v-5M11 17V9M16 17v-7M4 8l5-4 4 3 7-5"/></symbol>
+    <symbol id="i-lungs" viewBox="0 0 24 24"><path d="M12 3v9M9 5v7c0 3-1 6-4 7-2 .5-3-1-3-3 0-3 2-8 4-11 1-1.5 3-1 3 0zM15 5v7c0 3 1 6 4 7 2 .5 3-1 3-3 0-3-2-8-4-11-1-1.5-3-1-3 0z"/></symbol>
+    <symbol id="i-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5c1 1.3 2.2 2 3.5 2s2.5-.7 3.5-2M9 9.5h.01M15 9.5h.01"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5"/></symbol>
+    <symbol id="i-clip" viewBox="0 0 24 24"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4V3h6v1M9 11h6M9 15h4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  </svg>
+
+  <!-- ============================================================
+       1. NAVIGATION (sticky, glassmorphism)
+       ============================================================ -->
+  <header class="glass-nav fixed top-0 inset-x-0 z-50">
+    <nav class="max-w-7xl mx-auto px-5 h-16 flex items-center justify-between gap-6" aria-label="Main navigation">
+      <a href="#home" class="flex items-center gap-3 font-heading font-extrabold text-ink">
+        <span class="grid place-items-center w-10 h-10 rounded-xl bg-brand text-white text-lg">Dr</span>
+        <span class="hidden sm:inline text-lg">Dr. Minhazur Rahman Tushar</span>
+      </a>
+      <ul class="hidden lg:flex items-center gap-9 text-[0.95rem] text-slate-700">
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#specialties">Specialties</a></li>
+        <li><a class="nav-link" href="#qualifications">Qualifications</a></li>
+        <li><a class="nav-link" href="#visit">Your Visit</a></li>
+        <li><a class="nav-link" href="#chambers">Chambers</a></li>
+      </ul>
+      <div class="flex items-center gap-2">
+        <a href="#chambers" class="btn btn-solid !py-2.5 !px-5 text-sm"><svg class="ic"><use href="#i-cal"/></svg>Book appointment</a>
+        <button id="menuBtn" class="lg:hidden p-2 rounded-lg text-slate-700" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><svg class="ic !w-6 !h-6"><use href="#i-menu"/></svg></button>
+      </div>
+    </nav>
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-teal-100 px-5 py-3 bg-white/90">
+      <a class="block py-2.5 font-medium" href="#about">About</a>
+      <a class="block py-2.5 font-medium" href="#specialties">Specialties</a>
+      <a class="block py-2.5 font-medium" href="#qualifications">Qualifications</a>
+      <a class="block py-2.5 font-medium" href="#visit">Your Visit</a>
+      <a class="block py-2.5 font-medium" href="#chambers">Chambers</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         2. HERO
+         Photo: images/dr-hero.jpg (full-cover background on desktop)
+         ============================================================ -->
+    <section id="home" class="hero-bg relative overflow-hidden flex flex-col lg:justify-center pt-28 pb-28 md:pt-32 md:pb-32 lg:min-h-[46rem]">
+
+      <!-- ▼ HERO PHOTO (images/dr-hero.jpg): sits on the right half on desktop and fades softly into the
+           background on its left edge. Shown below the text on mobile.
+           Make the photo wider/narrower by changing lg:w-[52%]. Change the fade size with the 26% value. -->
+      <div class="relative order-last mt-10 mx-5 h-[26rem] overflow-hidden rounded-3xl shadow-xl lg:order-none lg:mt-0 lg:mx-0 lg:rounded-none lg:shadow-none lg:h-auto lg:absolute lg:top-16 lg:right-0 lg:bottom-0 lg:w-[52%]">
+        <img src="images/dr-hero.jpg" alt="Dr. Minhazur Rahman Tushar, pediatrician, with a baby patient in a bright pediatric clinic" class="w-full h-full object-cover object-top lg:[mask-image:linear-gradient(to_right,transparent,#000_26%)]" onerror="this.style.display='none'" />
+      </div>
+
+      <!-- Playful decor: star -->
+      <svg class="ic !w-8 !h-8 !fill-current text-amber-300 absolute top-32 left-[6%] float hidden sm:block" aria-hidden="true"><use href="#i-star"/></svg>
+      <div class="relative z-10 w-full max-w-7xl mx-auto px-5 grid lg:grid-cols-2 gap-14 items-center">
+
+        <div>
+          <p class="inline-flex items-center gap-2 rounded-full bg-white/80 border border-teal-100 text-brand-dark text-sm font-medium px-4 py-2 shadow-sm">
+            <svg class="ic !w-5 !h-5"><use href="#i-pulse"/></svg>Expert care for a healthier tomorrow
+          </p>
+          <h1 class="mt-7 text-5xl sm:text-6xl xl:text-7xl font-extrabold leading-[1.03]">Dr. Minhazur Rahman Tushar</h1>
+          <p class="mt-5 font-heading text-2xl sm:text-3xl font-bold text-brand">Assistant Professor &amp; Consultant</p>
+          <p class="mt-1 font-heading text-xl sm:text-2xl font-medium text-ink">Neonatal &amp; Child Medicine Specialist</p>
+          <p class="mt-6 text-lg leading-relaxed text-slate-600 max-w-lg">With 14+ years of experience, I am dedicated to providing the best possible care for your child, from the first days of life to the teenage years.</p>
+
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#chambers" class="btn btn-solid"><svg class="ic"><use href="#i-cal"/></svg>Book Appointment<svg class="ic"><use href="#i-arrow"/></svg></a>
+            <a href="tel:+8801911988450" class="btn btn-line"><svg class="ic"><use href="#i-phone"/></svg>Call: +880 1911-988450</a>
+          </div>
+
+          <ul class="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium text-slate-700">
+            <li class="flex items-center gap-2"><svg class="ic text-brand"><use href="#i-check"/></svg>Newborn to adolescent care</li>
+            <li class="flex items-center gap-2"><svg class="ic text-brand"><use href="#i-check"/></svg>Family-centered approach</li>
+            <li class="flex items-center gap-2"><svg class="ic text-brand"><use href="#i-check"/></svg>Evidence-based treatment</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Wave divider into the next section -->
+      <svg class="absolute bottom-0 left-0 w-full h-12 md:h-20 text-[#f8fbfb] z-10" viewBox="0 0 1440 80" preserveAspectRatio="none" fill="currentColor" aria-hidden="true"><path d="M0 44C240 84 480 4 720 34s480 50 720 8V80H0z"/></svg>
+    </section>
+
+    <!-- ============================================================
+         3. QUICK STATS
+         ============================================================ -->
+    <section aria-label="At a glance" class="relative z-20 max-w-7xl mx-auto px-5 -mt-6 md:-mt-8">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="card lift p-5 flex items-center gap-3 shadow-sm"><span class="chip c-teal"><svg class="ic !w-6 !h-6"><use href="#i-baby"/></svg></span><p class="text-sm leading-tight"><b class="block font-heading text-lg text-ink">14+ Years</b>of Experience</p></div>
+        <div class="card lift p-5 flex items-center gap-3 shadow-sm"><span class="chip c-sky"><svg class="ic !w-6 !h-6"><use href="#i-steth"/></svg></span><p class="text-sm leading-tight"><b class="block font-heading text-base text-ink">Specialist in</b>Neonatal &amp; Child Medicine</p></div>
+        <div class="card lift p-5 flex items-center gap-3 shadow-sm"><span class="chip c-sun"><svg class="ic !w-6 !h-6"><use href="#i-hospital"/></svg></span><p class="text-sm leading-tight"><b class="block font-heading text-base text-ink">Available at</b>Leading Hospitals in Uttara, Dhaka</p></div>
+        <div class="card lift p-5 flex items-center gap-3 shadow-sm"><span class="chip c-rose"><svg class="ic !w-6 !h-6"><use href="#i-shield"/></svg></span><p class="text-sm leading-tight"><b class="block font-heading text-base text-ink">Trusted Care</b>for Your Child</p></div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         4. ABOUT & ACADEMIC LEADERSHIP
+         Photo: images/image.jpeg
+         ============================================================ -->
+    <section id="about" class="max-w-7xl mx-auto px-5 py-20 md:py-28">
+      <div class="grid lg:grid-cols-12 gap-14 items-center">
+
+        <div class="lg:col-span-5 relative max-w-md mx-auto w-full">
+          <div class="absolute inset-0 -rotate-6 rounded-[2rem] bg-amber-200/70" aria-hidden="true"></div>
+          <div class="absolute inset-0 rotate-3 rounded-[2rem] bg-teal-200/70" aria-hidden="true"></div>
+          <div class="relative aspect-[4/4.6] overflow-hidden rounded-[2rem] border-8 border-white shadow-xl shadow-teal-900/15 bg-brand-soft">
+            <img src="images/image.jpeg" alt="Portrait of Dr. Minhazur Rahman Tushar" class="w-full h-full object-cover" onerror="this.style.display='none'" />
+          </div>
+          <div class="card absolute -bottom-6 right-2 sm:-right-6 z-10 p-4 pr-5 flex items-center gap-3 shadow-xl">
+            <span class="chip c-teal !w-11 !h-11"><svg class="ic"><use href="#i-cap"/></svg></span>
+            <!-- ▼ AFFILIATION: change the college name here -->
+            <p class="leading-tight text-sm"><b class="block font-heading text-ink">Teaching &amp; mentoring</b>Assistant Professor, City Medical College</p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <h2 class="h-rule text-3xl sm:text-4xl font-extrabold">About Me</h2>
+          <p class="mt-6 text-lg leading-relaxed">
+            I am Dr. Minhazur Rahman Tushar, an Assistant Professor and Consultant in Neonatal &amp; Child Medicine (Pediatrician), with over 14 years of experience in child healthcare. My goal is to provide compassionate, evidence-based, and family-centered care for every child.
+          </p>
+          <p class="mt-4 leading-relaxed">
+            Alongside my clinical practice, I teach and mentor medical students and trainee doctors in child health, so that the next generation of pediatricians learns from real patients and current evidence.
+          </p>
+
+          <div class="mt-8 grid sm:grid-cols-3 gap-4">
+            <div class="card p-5"><span class="chip c-rose !w-11 !h-11"><svg class="ic"><use href="#i-pulse"/></svg></span><h3 class="mt-3 font-heading font-bold">Compassionate</h3><p class="mt-1 text-sm">Gentle with children, patient with parents.</p></div>
+            <div class="card p-5"><span class="chip c-sky !w-11 !h-11"><svg class="ic"><use href="#i-clip"/></svg></span><h3 class="mt-3 font-heading font-bold">Evidence-based</h3><p class="mt-1 text-sm">Treatment guided by current medical evidence.</p></div>
+            <div class="card p-5"><span class="chip c-sun !w-11 !h-11"><svg class="ic"><use href="#i-smile"/></svg></span><h3 class="mt-3 font-heading font-bold">Family-centered</h3><p class="mt-1 text-sm">Parents are partners in every care plan.</p></div>
+          </div>
+
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#chambers" class="btn btn-solid"><svg class="ic"><use href="#i-cal"/></svg>Book Appointment</a>
+            <a href="#specialties" class="btn btn-line">View Specialties<svg class="ic"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5. CLINICAL SPECIALTIES (6 cards)
+         ============================================================ -->
+    <section id="specialties" class="dots bg-brand-mist/60 border-y border-teal-100 py-20 md:py-28">
+      <div class="max-w-7xl mx-auto px-5">
+        <h2 class="h-rule center text-center text-3xl sm:text-4xl font-extrabold">Clinical Specialties</h2>
+        <p class="mt-3 text-center max-w-xl mx-auto">Complete care for your child, from the first days of life through adolescence.</p>
+
+        <div class="mt-12 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article class="card lift p-7"><span class="chip c-rose"><svg class="ic !w-6 !h-6"><use href="#i-pulse"/></svg></span><h3 class="mt-5 font-heading font-bold text-xl">Neonatal &amp; Newborn Care</h3><p class="mt-2 leading-relaxed text-[0.95rem]">Premature infants, newborn jaundice, feeding difficulties and neonatal infections.</p></article>
+          <article class="card lift p-7"><span class="chip c-sun"><svg class="ic !w-6 !h-6"><use href="#i-chart"/></svg></span><h3 class="mt-5 font-heading font-bold text-xl">Child Nutrition &amp; Growth</h3><p class="mt-2 leading-relaxed text-[0.95rem]">Dietary planning, malnutrition recovery and growth milestone monitoring.</p></article>
+          <article class="card lift p-7"><span class="chip c-sky"><svg class="ic !w-6 !h-6"><use href="#i-lungs"/></svg></span><h3 class="mt-5 font-heading font-bold text-xl">Pediatric Asthma &amp; Allergies</h3><p class="mt-2 leading-relaxed text-[0.95rem]">Diagnosis and management of childhood asthma, wheezing and respiratory allergies.</p></article>
+          <article class="card lift p-7"><span class="chip c-teal"><svg class="ic !w-6 !h-6"><use href="#i-steth"/></svg></span><h3 class="mt-5 font-heading font-bold text-xl">General Pediatrics</h3><p class="mt-2 leading-relaxed text-[0.95rem]">Acute fevers, viral and bacterial infections, gastrointestinal issues and adolescent care.</p></article>
+          <article class="card lift p-7"><span class="chip c-rose"><svg class="ic !w-6 !h-6"><use href="#i-syringe"/></svg></span><h3 class="mt-5 font-heading font-bold text-xl">Immunization &amp; Routine Checkups</h3><p class="mt-2 leading-relaxed text-[0.95rem]">Well-baby visits, vaccination guidance and preventive screenings.</p></article>
+          <article class="card lift p-7"><span class="chip c-sun"><svg class="ic !w-6 !h-6"><use href="#i-smile"/></svg></span><h3 class="mt-5 font-heading font-bold text-xl">Developmental Assessment</h3><p class="mt-2 leading-relaxed text-[0.95rem]">Speech, motor skills and behavioral milestones.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         6. QUALIFICATIONS (deep teal contrast band)
+         ============================================================ -->
+    <section id="qualifications" class="relative overflow-hidden bg-gradient-to-br from-ink via-[#0c4a4d] to-brand-deep py-20 md:py-24">
+      <div class="absolute -top-20 -right-20 w-72 h-72 rounded-full bg-teal-400/10" aria-hidden="true"></div>
+      <div class="absolute -bottom-24 -left-16 w-72 h-72 rounded-full bg-amber-300/10" aria-hidden="true"></div>
+      <div class="relative max-w-7xl mx-auto px-5">
+        <h2 class="h-rule center text-center text-3xl sm:text-4xl font-extrabold !text-white">Qualifications &amp; Training</h2>
+        <p class="mt-3 text-center text-teal-100/80">Degrees and certifications from Bangladesh, America and Australia.</p>
+
+        <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+          <article class="rounded-2xl border border-white/15 bg-white/10 p-6 text-center backdrop-blur"><span class="mx-auto grid place-items-center w-12 h-12 rounded-full bg-white/15 text-teal-200"><svg class="ic"><use href="#i-cap"/></svg></span><h3 class="mt-4 font-heading font-bold text-xl !text-white">MBBS</h3><p class="mt-1 text-sm text-teal-100/80">Dhaka</p></article>
+          <article class="rounded-2xl border border-white/15 bg-white/10 p-6 text-center backdrop-blur"><span class="mx-auto grid place-items-center w-12 h-12 rounded-full bg-white/15 text-teal-200"><svg class="ic"><use href="#i-award"/></svg></span><h3 class="mt-4 font-heading font-bold text-xl !text-white">FCPS</h3><p class="mt-1 text-sm text-teal-100/80">Child (Pediatrics)</p></article>
+          <article class="rounded-2xl border border-white/15 bg-white/10 p-6 text-center backdrop-blur"><span class="mx-auto grid place-items-center w-12 h-12 rounded-full bg-white/15 text-teal-200"><svg class="ic"><use href="#i-award"/></svg></span><h3 class="mt-4 font-heading font-bold text-xl !text-white">DCH</h3><p class="mt-1 text-sm text-teal-100/80">Diploma in Child Health</p></article>
+          <article class="rounded-2xl border border-white/15 bg-white/10 p-6 text-center backdrop-blur"><span class="mx-auto grid place-items-center w-12 h-12 rounded-full bg-white/15 text-teal-200"><svg class="ic"><use href="#i-star"/></svg></span><h3 class="mt-4 font-heading font-bold text-xl !text-white">MACP</h3><p class="mt-1 text-sm text-teal-100/80">America</p></article>
+          <article class="rounded-2xl border border-white/15 bg-white/10 p-6 text-center backdrop-blur sm:col-span-2 lg:col-span-1"><span class="mx-auto grid place-items-center w-12 h-12 rounded-full bg-white/15 text-teal-200"><svg class="ic"><use href="#i-chart"/></svg></span><h3 class="mt-4 font-heading font-bold text-xl !text-white">IPPN</h3><p class="mt-1 text-sm text-teal-100/80">Child Nutrition, Australia</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         7. YOUR VISIT (what to expect + what to bring)
+         ============================================================ -->
+    <section id="visit" class="max-w-7xl mx-auto px-5 py-20 md:py-28">
+      <h2 class="h-rule center text-center text-3xl sm:text-4xl font-extrabold">Your Child's Visit</h2>
+      <p class="mt-3 text-center max-w-xl mx-auto">A calm, clear process, so you know what to expect at every step.</p>
+
+      <div class="mt-12 grid lg:grid-cols-3 gap-6">
+        <div class="lg:col-span-2 grid sm:grid-cols-2 gap-6">
+          <article class="card p-6"><span class="chip c-teal"><svg class="ic !w-6 !h-6"><use href="#i-phone"/></svg></span><h3 class="mt-4 font-heading font-bold text-lg">1. Book by phone</h3><p class="mt-2 text-[0.95rem] leading-relaxed">Call a chamber hotline and reserve a time that suits your family.</p></article>
+          <article class="card p-6"><span class="chip c-sky"><svg class="ic !w-6 !h-6"><use href="#i-steth"/></svg></span><h3 class="mt-4 font-heading font-bold text-lg">2. Gentle examination</h3><p class="mt-2 text-[0.95rem] leading-relaxed">A careful history, a friendly check-up and a look at growth and development.</p></article>
+          <article class="card p-6"><span class="chip c-sun"><svg class="ic !w-6 !h-6"><use href="#i-clip"/></svg></span><h3 class="mt-4 font-heading font-bold text-lg">3. A clear care plan</h3><p class="mt-2 text-[0.95rem] leading-relaxed">Diagnosis, medicines, feeding and vaccine guidance explained in plain language.</p></article>
+          <article class="card p-6"><span class="chip c-rose"><svg class="ic !w-6 !h-6"><use href="#i-cal"/></svg></span><h3 class="mt-4 font-heading font-bold text-lg">4. Follow-up</h3><p class="mt-2 text-[0.95rem] leading-relaxed">Review visits to track recovery, growth and the vaccination schedule.</p></article>
+        </div>
+
+        <aside class="rounded-2xl bg-gradient-to-br from-amber-50 to-white border border-amber-200 p-7">
+          <h3 class="font-heading font-bold text-xl">What to bring</h3>
+          <ul class="mt-5 space-y-3.5 text-[0.95rem]">
+            <li class="flex gap-3"><span class="chip c-sun !w-7 !h-7 !rounded-full"><svg class="ic !w-4 !h-4"><use href="#i-check"/></svg></span>Vaccination card</li>
+            <li class="flex gap-3"><span class="chip c-sun !w-7 !h-7 !rounded-full"><svg class="ic !w-4 !h-4"><use href="#i-check"/></svg></span>Previous reports and prescriptions</li>
+            <li class="flex gap-3"><span class="chip c-sun !w-7 !h-7 !rounded-full"><svg class="ic !w-4 !h-4"><use href="#i-check"/></svg></span>Current medicines and feeding routine</li>
+            <li class="flex gap-3"><span class="chip c-sun !w-7 !h-7 !rounded-full"><svg class="ic !w-4 !h-4"><use href="#i-check"/></svg></span>Birth details for newborns and infants</li>
+            <li class="flex gap-3"><span class="chip c-sun !w-7 !h-7 !rounded-full"><svg class="ic !w-4 !h-4"><use href="#i-check"/></svg></span>Your questions, written down</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         8. CHAMBERS & APPOINTMENT
+         To add another chamber later: copy the whole <article> below and paste it under itself.
+         ============================================================ -->
+    <section id="chambers" class="dots bg-gradient-to-b from-brand-mist to-white border-t border-teal-100 py-20 md:py-28">
+      <div class="max-w-5xl mx-auto px-5">
+        <h2 class="h-rule center text-center text-3xl sm:text-4xl font-extrabold">Chambers</h2>
+        <p class="mt-3 text-center text-lg">Find me at the following hospital in Dhaka</p>
+
+        <div class="mt-12 grid gap-6">
+          <article class="card overflow-hidden grid lg:grid-cols-[1.25fr_1fr] shadow-lg shadow-teal-900/5">
+
+            <div class="p-7 sm:p-9">
+              <span class="chip bg-brand text-white"><svg class="ic !w-6 !h-6"><use href="#i-hospital"/></svg></span>
+              <h3 class="mt-5 font-heading font-bold text-2xl">Uttara General Hospital</h3>
+              <p class="mt-3 flex gap-2.5"><svg class="ic mt-0.5 text-brand"><use href="#i-pin"/></svg>House 65, Road 13, Sector 10, Uttara, Dhaka 1230</p>
+              <a class="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-dark hover:underline" href="https://www.google.com/maps/search/?api=1&query=Uttara+General+Hospital+Sector+10+Uttara+Dhaka" target="_blank" rel="noopener">Get directions<svg class="ic !w-4 !h-4"><use href="#i-arrow"/></svg></a>
+
+              <!-- ▼ VISITING HOURS: edit days and times here -->
+              <div class="mt-6 space-y-3">
+                <p class="flex items-center gap-3 rounded-xl bg-brand-mist border border-teal-100 px-4 py-3 text-sm"><svg class="ic text-brand"><use href="#i-clock"/></svg><span><b class="text-ink">Sat, Mon, Thu</b><br />10:00 AM – 2:00 PM</span></p>
+                <p class="flex items-center gap-3 rounded-xl bg-amber-50 border border-amber-200 px-4 py-3 text-sm"><svg class="ic text-amber-700"><use href="#i-clock"/></svg><span><b class="text-ink">Sun, Tue, Wed, Fri</b><br />2:00 PM – 9:00 PM</span></p>
+              </div>
+            </div>
+
+            <div class="bg-gradient-to-br from-brand to-brand-deep text-white p-7 sm:p-9 flex flex-col justify-center">
+              <h3 class="font-heading font-bold text-2xl !text-white">Call to book</h3>
+              <p class="mt-2 text-teal-50/90">Call a hotline to reserve your child's appointment.</p>
+              <div class="mt-6 flex flex-col gap-3">
+                <a class="btn btn-white" href="tel:+8801911988450" aria-label="Call Uttara General Hospital at +880 1911-988450"><svg class="ic"><use href="#i-phone"/></svg>+880 1911-988450</a>
+                <a class="btn btn-white" href="tel:+8801901092608" aria-label="Call Uttara General Hospital at +880 1901-092608"><svg class="ic"><use href="#i-phone"/></svg>+880 1901-092608</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="mt-8 text-center text-sm text-slate-500">For a medical emergency, go to the nearest emergency department instead of calling to book.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Small message shown on desktop when a phone number is clicked -->
+  <div id="toast" role="status" class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 max-w-[90vw] rounded-full bg-ink text-white text-sm px-5 py-3 shadow-xl opacity-0 pointer-events-none transition-opacity"></div>
+
+  <!-- Floating call button (always reachable on phones) -->
+  <a href="tel:+8801911988450" class="btn btn-solid fixed bottom-5 right-5 z-40 !px-5 !py-3.5 shadow-xl" aria-label="Call to book an appointment"><svg class="ic"><use href="#i-phone"/></svg><span class="hidden sm:inline">Call now</span></a>
+
+  <!-- ============================================================
+       9. FOOTER
+       ============================================================ -->
+  <footer class="bg-ink text-slate-300">
+    <div class="max-w-7xl mx-auto px-5 py-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
+      <div>
+        <p class="font-heading font-extrabold text-xl text-white">Dr. Minhazur Rahman Tushar</p>
+        <p class="mt-3 text-sm leading-relaxed text-slate-400">Assistant Professor &amp; Neonatal and Child Medicine Specialist (Pediatrician), Dhaka, Bangladesh.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <p class="font-semibold text-white text-sm">Explore</p>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li><a class="hover:text-teal-300" href="#about">About</a></li>
+          <li><a class="hover:text-teal-300" href="#specialties">Specialties</a></li>
+          <li><a class="hover:text-teal-300" href="#qualifications">Qualifications</a></li>
+          <li><a class="hover:text-teal-300" href="#visit">Your Visit</a></li>
+          <li><a class="hover:text-teal-300" href="#chambers">Chambers</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="font-semibold text-white text-sm">Call to book (Uttara General Hospital)</p>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li><a class="hover:text-teal-300" href="tel:+8801911988450">+880 1911-988450</a></li>
+          <li><a class="hover:text-teal-300" href="tel:+8801901092608">+880 1901-092608</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10 py-5 px-5 text-center text-xs text-slate-500">
+      &copy; <span id="year">2026</span> Dr. Minhazur Rahman Tushar. General information only, not a substitute for medical advice.
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu
+    const btn = document.getElementById('menuBtn'), menu = document.getElementById('mobileMenu');
+    btn.addEventListener('click', () => btn.setAttribute('aria-expanded', String(!menu.classList.toggle('hidden'))));
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { menu.classList.add('hidden'); btn.setAttribute('aria-expanded', 'false'); }));
+    // Highlight the nav link of the section in view
+    const links = [...document.querySelectorAll('.nav-link')];
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+    }), { rootMargin: '-45% 0px -50% 0px' });
+    ['about', 'specialties', 'qualifications', 'visit', 'chambers'].forEach(id => io.observe(document.getElementById(id)));
+    // Click-to-call: on a phone the tel: link opens the dialer by itself.
+    // On a desktop (no dialer), also copy the number and show a short message.
+    const toast = document.getElementById('toast');
+    document.querySelectorAll('a[href^="tel:"]').forEach(a => a.addEventListener('click', () => {
+      if (!window.matchMedia('(pointer: fine)').matches) return;
+      const num = a.getAttribute('href').replace('tel:', '');
+      const show = msg => { toast.textContent = msg; toast.classList.remove('opacity-0'); clearTimeout(toast._t); toast._t = setTimeout(() => toast.classList.add('opacity-0'), 3500); };
+      (navigator.clipboard ? navigator.clipboard.writeText(num) : Promise.reject()).then(() => show('Number copied: ' + num + '. On a phone, this opens the dialer.'), () => show('Call: ' + num));
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
