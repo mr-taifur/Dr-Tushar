@@ -101,11 +101,11 @@
         <span class="hidden sm:inline text-lg">Dr. Minhazur Rahman Tushar</span>
       </a>
       <ul class="hidden lg:flex items-center gap-9 text-[0.95rem] text-slate-700">
+        <li><a class="nav-link" href="#chambers">Chambers</a></li>
         <li><a class="nav-link" href="#about">About</a></li>
         <li><a class="nav-link" href="#specialties">Specialties</a></li>
         <li><a class="nav-link" href="#qualifications">Qualifications</a></li>
         <li><a class="nav-link" href="#visit">Your Visit</a></li>
-        <li><a class="nav-link" href="#chambers">Chambers</a></li>
       </ul>
       <div class="flex items-center gap-2">
         <a href="#chambers" class="btn btn-solid !py-2.5 !px-5 text-sm"><svg class="ic"><use href="#i-cal"/></svg>Book appointment</a>
@@ -113,11 +113,11 @@
       </div>
     </nav>
     <div id="mobileMenu" class="hidden lg:hidden border-t border-teal-100 px-5 py-3 bg-white/90">
+      <a class="block py-2.5 font-medium" href="#chambers">Chambers</a>
       <a class="block py-2.5 font-medium" href="#about">About</a>
       <a class="block py-2.5 font-medium" href="#specialties">Specialties</a>
       <a class="block py-2.5 font-medium" href="#qualifications">Qualifications</a>
       <a class="block py-2.5 font-medium" href="#visit">Your Visit</a>
-      <a class="block py-2.5 font-medium" href="#chambers">Chambers</a>
     </div>
   </header>
 
@@ -176,6 +176,46 @@
         <div class="card lift p-5 flex items-center gap-3 shadow-sm"><span class="chip c-sky"><svg class="ic !w-6 !h-6"><use href="#i-steth"/></svg></span><p class="text-sm leading-tight"><b class="block font-heading text-base text-ink">Specialist in</b>Neonatal &amp; Child Medicine</p></div>
         <div class="card lift p-5 flex items-center gap-3 shadow-sm"><span class="chip c-sun"><svg class="ic !w-6 !h-6"><use href="#i-hospital"/></svg></span><p class="text-sm leading-tight"><b class="block font-heading text-base text-ink">Available at</b>Leading Hospitals in Uttara, Dhaka</p></div>
         <div class="card lift p-5 flex items-center gap-3 shadow-sm"><span class="chip c-rose"><svg class="ic !w-6 !h-6"><use href="#i-shield"/></svg></span><p class="text-sm leading-tight"><b class="block font-heading text-base text-ink">Trusted Care</b>for Your Child</p></div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         3b. CHAMBERS & APPOINTMENT (placed near the top for patient convenience)
+         To add another chamber later: copy the whole <article> below and paste it under itself.
+         ============================================================ -->
+    <section id="chambers" class="dots bg-gradient-to-b from-brand-mist to-white border-y border-teal-100 mt-16 py-16 md:py-20">
+      <div class="max-w-5xl mx-auto px-5">
+        <h2 class="h-rule center text-center text-3xl sm:text-4xl font-extrabold">Chambers</h2>
+        <p class="mt-3 text-center text-lg">Find me at the following hospital in Dhaka</p>
+
+        <div class="mt-12 grid gap-6">
+          <article class="card overflow-hidden grid lg:grid-cols-[1.25fr_1fr] shadow-lg shadow-teal-900/5">
+
+            <div class="p-7 sm:p-9">
+              <span class="chip bg-brand text-white"><svg class="ic !w-6 !h-6"><use href="#i-hospital"/></svg></span>
+              <h3 class="mt-5 font-heading font-bold text-2xl">Uttara General Hospital</h3>
+              <p class="mt-3 flex gap-2.5"><svg class="ic mt-0.5 text-brand"><use href="#i-pin"/></svg>House 65, Road 13, Sector 10, Uttara, Dhaka 1230</p>
+              <a class="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-dark hover:underline" href="https://www.google.com/maps/search/?api=1&query=Uttara+General+Hospital+Sector+10+Uttara+Dhaka" target="_blank" rel="noopener">Get directions<svg class="ic !w-4 !h-4"><use href="#i-arrow"/></svg></a>
+
+              <!-- ▼ VISITING HOURS: edit days and times here -->
+              <div class="mt-6 space-y-3">
+                <p class="flex items-center gap-3 rounded-xl bg-brand-mist border border-teal-100 px-4 py-3 text-sm"><svg class="ic text-brand"><use href="#i-clock"/></svg><span><b class="text-ink">Sat, Mon, Thu</b><br />10:00 AM – 2:00 PM</span></p>
+                <p class="flex items-center gap-3 rounded-xl bg-amber-50 border border-amber-200 px-4 py-3 text-sm"><svg class="ic text-amber-700"><use href="#i-clock"/></svg><span><b class="text-ink">Sun, Tue, Wed, Fri</b><br />2:00 PM – 9:00 PM</span></p>
+              </div>
+            </div>
+
+            <div class="bg-gradient-to-br from-brand to-brand-deep text-white p-7 sm:p-9 flex flex-col justify-center">
+              <h3 class="font-heading font-bold text-2xl !text-white">Call to book</h3>
+              <p class="mt-2 text-teal-50/90">Call a hotline to reserve your child's appointment.</p>
+              <div class="mt-6 flex flex-col gap-3">
+                <a class="btn btn-white" href="tel:+8801911988450" aria-label="Call Uttara General Hospital at +880 1911-988450"><svg class="ic"><use href="#i-phone"/></svg>+880 1911-988450</a>
+                <a class="btn btn-white" href="tel:+8801901092608" aria-label="Call Uttara General Hospital at +880 1901-092608"><svg class="ic"><use href="#i-phone"/></svg>+880 1901-092608</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="mt-8 text-center text-sm text-slate-500">For a medical emergency, go to the nearest emergency department instead of calling to book.</p>
       </div>
     </section>
 
@@ -289,45 +329,6 @@
       </div>
     </section>
 
-    <!-- ============================================================
-         8. CHAMBERS & APPOINTMENT
-         To add another chamber later: copy the whole <article> below and paste it under itself.
-         ============================================================ -->
-    <section id="chambers" class="dots bg-gradient-to-b from-brand-mist to-white border-t border-teal-100 py-20 md:py-28">
-      <div class="max-w-5xl mx-auto px-5">
-        <h2 class="h-rule center text-center text-3xl sm:text-4xl font-extrabold">Chambers</h2>
-        <p class="mt-3 text-center text-lg">Find me at the following hospital in Dhaka</p>
-
-        <div class="mt-12 grid gap-6">
-          <article class="card overflow-hidden grid lg:grid-cols-[1.25fr_1fr] shadow-lg shadow-teal-900/5">
-
-            <div class="p-7 sm:p-9">
-              <span class="chip bg-brand text-white"><svg class="ic !w-6 !h-6"><use href="#i-hospital"/></svg></span>
-              <h3 class="mt-5 font-heading font-bold text-2xl">Uttara General Hospital</h3>
-              <p class="mt-3 flex gap-2.5"><svg class="ic mt-0.5 text-brand"><use href="#i-pin"/></svg>House 65, Road 13, Sector 10, Uttara, Dhaka 1230</p>
-              <a class="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-dark hover:underline" href="https://www.google.com/maps/search/?api=1&query=Uttara+General+Hospital+Sector+10+Uttara+Dhaka" target="_blank" rel="noopener">Get directions<svg class="ic !w-4 !h-4"><use href="#i-arrow"/></svg></a>
-
-              <!-- ▼ VISITING HOURS: edit days and times here -->
-              <div class="mt-6 space-y-3">
-                <p class="flex items-center gap-3 rounded-xl bg-brand-mist border border-teal-100 px-4 py-3 text-sm"><svg class="ic text-brand"><use href="#i-clock"/></svg><span><b class="text-ink">Sat, Mon, Thu</b><br />2:00 PM – 9:00 PM</span></p>
-                <p class="flex items-center gap-3 rounded-xl bg-amber-50 border border-amber-200 px-4 py-3 text-sm"><svg class="ic text-amber-700"><use href="#i-clock"/></svg><span><b class="text-ink">Sun, Tue, Wed, Fri</b><br />2:00 PM – 9:00 PM</span></p>
-              </div>
-            </div>
-
-            <div class="bg-gradient-to-br from-brand to-brand-deep text-white p-7 sm:p-9 flex flex-col justify-center">
-              <h3 class="font-heading font-bold text-2xl !text-white">Call to book</h3>
-              <p class="mt-2 text-teal-50/90">Call a hotline to reserve your child's appointment.</p>
-              <div class="mt-6 flex flex-col gap-3">
-                <a class="btn btn-white" href="tel:+8801911988450" aria-label="Call Uttara General Hospital at +880 1911-988450"><svg class="ic"><use href="#i-phone"/></svg>+880 1911-988450</a>
-                <a class="btn btn-white" href="tel:+8801901092608" aria-label="Call Uttara General Hospital at +880 1901-092608"><svg class="ic"><use href="#i-phone"/></svg>+880 1901-092608</a>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <p class="mt-8 text-center text-sm text-slate-500">For a medical emergency, go to the nearest emergency department instead of calling to book.</p>
-      </div>
-    </section>
   </main>
 
   <!-- Small message shown on desktop when a phone number is clicked -->
@@ -348,11 +349,11 @@
       <nav aria-label="Footer navigation">
         <p class="font-semibold text-white text-sm">Explore</p>
         <ul class="mt-3 space-y-2 text-sm">
+          <li><a class="hover:text-teal-300" href="#chambers">Chambers</a></li>
           <li><a class="hover:text-teal-300" href="#about">About</a></li>
           <li><a class="hover:text-teal-300" href="#specialties">Specialties</a></li>
           <li><a class="hover:text-teal-300" href="#qualifications">Qualifications</a></li>
           <li><a class="hover:text-teal-300" href="#visit">Your Visit</a></li>
-          <li><a class="hover:text-teal-300" href="#chambers">Chambers</a></li>
         </ul>
       </nav>
       <div>
@@ -378,7 +379,7 @@
     const io = new IntersectionObserver(es => es.forEach(e => {
       if (e.isIntersecting) links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
     }), { rootMargin: '-45% 0px -50% 0px' });
-    ['about', 'specialties', 'qualifications', 'visit', 'chambers'].forEach(id => io.observe(document.getElementById(id)));
+    ['chambers', 'about', 'specialties', 'qualifications', 'visit'].forEach(id => io.observe(document.getElementById(id)));
     // Click-to-call: on a phone the tel: link opens the dialer by itself.
     // On a desktop (no dialer), also copy the number and show a short message.
     const toast = document.getElementById('toast');
